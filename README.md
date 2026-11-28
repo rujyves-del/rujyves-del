@@ -67,12 +67,3 @@
 - Mise en conteneur, tests et intégration continue Git/GitHub
 
 ---
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=rujyves&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Langages](https://github-readme-stats.vercel.app/api/top-langs/?username=rujyves&layout=compact&theme=tokyonight&hide_border=true)
-
-![Trophées](https://github-profile-trophy.vercel.app/?username=rujyves&theme=tokyonight&no-frame=true&column=7&margin-w=8)
-
-</div>
