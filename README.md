@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="banner.png" alt="rujyves-del — développeur full-stack" width="100%" />
+
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
@@ -9,7 +11,7 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-![Profil](https://komarev.com/ghpvc/?username=rujyves&style=for-the-badge&color=00c6ff&label=VISITEURS)
+![Profil](https://komarev.com/ghpvc/?username=rujyves-del&style=for-the-badge&color=00c6ff&label=VISITEURS)
 
 </div>
 
@@ -67,3 +69,6 @@
 - Mise en conteneur, tests et intégration continue Git/GitHub
 
 ---
+![Stats](https://github-readme-stats.vercel.app/api?username=rujyves-del&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Langages](https://github-readme-stats.vercel.app/api/top-langs/?username=rujyves-del&layout=compact&theme=tokyonight&hide_border=true)
+![Trophées](https://github-profile-trophy.vercel.app/?username=rujyves-del&theme=tokyonight&no-frame=true&column=7&margin-w=8)
