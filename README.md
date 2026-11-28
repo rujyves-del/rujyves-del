@@ -1,6 +1,13 @@
 <div align="center">
 
-<img src="banner.png" alt="rujyves-del — développeur full-stack" width="100%" />
+<table width="100%">
+  <tr>
+    <td bgcolor="#0f2027" style="padding:36px 28px; border-radius:12px; border-left:6px solid #00c6ff;">
+      <h1 style="color:#ffffff; font-size:38px; margin:0; letter-spacing:-1px;">rujyves-del</h1>
+      <p style="color:#00c6ff; font-size:13px; letter-spacing:3px; text-transform:uppercase; margin:10px 0 0;">Développeur full-stack — Web &amp; Mobile</p>
+    </td>
+  </tr>
+</table>
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -71,4 +78,3 @@
 ---
 ![Stats](https://github-readme-stats.vercel.app/api?username=rujyves-del&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 ![Langages](https://github-readme-stats.vercel.app/api/top-langs/?username=rujyves-del&layout=compact&theme=tokyonight&hide_border=true)
-![Trophées](https://github-profile-trophy.vercel.app/?username=rujyves-del&theme=tokyonight&no-frame=true&column=7&margin-w=8)
