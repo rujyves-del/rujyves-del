@@ -1,10 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=210&section=header&text=rujyves&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=D%C3%A9veloppeur%20Full-Stack%20%E2%80%94%20Web%20%26%20Mobile&descAlignY=56&descSize=18" width="100%" />
+<img src="banner.png" alt="rujyves — développeur full-stack" width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00C6FF&center=true&vCenter=true&width=620&lines=PHP+%C2%B7+JavaScript+%C2%B7+Node.js;Next.js+%C2%B7+Vue+%C2%B7+Angular;Du+maquette+Figma+au+d%C3%A9ploiement;Code+propre%2C+livraison+test%C3%A9e" alt="Typing SVG" />
-</a>
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ![Profil](https://komarev.com/ghpvc/?username=rujyves&style=for-the-badge&color=00c6ff&label=VISITEURS)
 
