@@ -1,9 +1,3 @@
- <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101522,100:243B55&height=180&section=header&text=RUYVES-DEL&fontSize=48&fontColor=ffffff&fontAlignY=45&desc=FULL-STACK%20DEVELOPER%20%7C%20WEB%20%26%20MOBILE&descAlignY=70&descSize=13&animation=fadeIn" width="100%" />
-
-</div>
-
 ## 👨‍💻 About Me
 
 <table>
@@ -40,7 +34,7 @@ const developer = {
 </td>
 <td width="45%" valign="middle" align="center">
 
-<img src="https://placehold.co/400x450/151923/8ab4f8?text=YOUR+IMAGE" width="100%" alt="Developer workspace" />
+<img src="ba.jpg" width="100%" alt="Developer workspace" />
 
 </td>
 </tr>
@@ -120,13 +114,7 @@ const developer = {
 
 </div>
 
-## 🏆 GitHub Trophies
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=rujyves-del&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2&column=4" width="100%" />
-
-</div>
 
 ---
 
