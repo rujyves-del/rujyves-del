@@ -49,19 +49,19 @@ const developer = {
 <a href="https://github.com/rujyves-del">
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://facebook.com/TON_IDENTIFIANT">
+<a href="https://facebook.com/rujyves.bahouna.2025">
 <img src="https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
 </a>
-<a href="https://tiktok.com/@TON_IDENTIFIANT">
+<a href="https://tiktok.com/@leboa03">
 <img src="https://img.shields.io/badge/TIKTOK-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
 </a>
-<a href="https://wa.me/NUMERO_INTERNATIONAL">
+<a href="https://wa.me/+242044762357">
 <img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
 </a>
-<a href="tel:+242XXXXXXXXX">
+<a href="tel:+242069551732">
 <img src="https://img.shields.io/badge/PHONE-34A853?style=for-the-badge&logo=phone&logoColor=white" />
 </a>
-<a href="mailto:TON_EMAIL">
+<a href="mailto:rujyves@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
