@@ -99,8 +99,6 @@ const developer = {
 
 **Development Environment**
 
-<img src="https://skillicons.dev/icons?i=vscode,visualstudio,androidstudio,bash,powershell" />
-
 ## 📊 GitHub Analytics
 
 <div align="center">
